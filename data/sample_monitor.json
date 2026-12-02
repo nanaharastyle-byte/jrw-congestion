@@ -1,29 +1,55 @@
 {
- "100C": [
+ "261C": [
   {
    "cars": [
     {
-     "carNo": 7,
+     "carNo": 1,
      "status": 1,
-     "congestion": 34,
-     "temp": 21,
-     "facilities": [],
+     "congestion": 0,
+     "temp": 19,
+     "facilities": [
+      1,
+      2
+     ],
      "types": []
     },
     {
-     "carNo": 6,
+     "carNo": 2,
      "status": 1,
-     "congestion": 36,
-     "temp": 21,
+     "congestion": 8,
+     "temp": 19,
      "facilities": [],
      "types": [
       3
      ]
     },
     {
+     "carNo": 3,
+     "status": 1,
+     "congestion": 15,
+     "temp": 20,
+     "facilities": [],
+     "types": []
+    }
+   ]
+  },
+  {
+   "cars": [
+    {
+     "carNo": 4,
+     "status": 1,
+     "congestion": 13,
+     "temp": 21,
+     "facilities": [
+      1,
+      2
+     ],
+     "types": []
+    },
+    {
      "carNo": 5,
      "status": 1,
-     "congestion": 36,
+     "congestion": 0,
      "temp": 20,
      "facilities": [],
      "types": [
@@ -31,40 +57,21 @@
      ]
     },
     {
-     "carNo": 4,
+     "carNo": 6,
      "status": 1,
-     "congestion": 37,
-     "temp": 19,
-     "facilities": [],
-     "types": []
-    },
-    {
-     "carNo": 3,
-     "status": 1,
-     "congestion": 29,
-     "temp": 19,
-     "facilities": [],
-     "types": []
-    },
-    {
-     "carNo": 2,
-     "status": 1,
-     "congestion": 37,
-     "temp": 19,
+     "congestion": 0,
+     "temp": 20,
      "facilities": [],
      "types": [
       3
      ]
     },
     {
-     "carNo": 1,
+     "carNo": 7,
      "status": 1,
-     "congestion": 30,
-     "temp": 20,
-     "facilities": [
-      1,
-      2
-     ],
+     "congestion": 2,
+     "temp": 19,
+     "facilities": [],
      "types": []
     }
    ]
