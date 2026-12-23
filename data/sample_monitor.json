@@ -1,11 +1,11 @@
 {
- "1234C": [
+ "100C": [
   {
    "cars": [
     {
      "carNo": 7,
      "status": 1,
-     "congestion": 3,
+     "congestion": 49,
      "temp": 20,
      "facilities": [],
      "types": []
@@ -13,7 +13,7 @@
     {
      "carNo": 6,
      "status": 1,
-     "congestion": 2,
+     "congestion": 50,
      "temp": 19,
      "facilities": [],
      "types": [
@@ -23,8 +23,8 @@
     {
      "carNo": 5,
      "status": 1,
-     "congestion": 1,
-     "temp": 19,
+     "congestion": 51,
+     "temp": 20,
      "facilities": [],
      "types": [
       4
@@ -33,15 +33,15 @@
     {
      "carNo": 4,
      "status": 1,
-     "congestion": 2,
-     "temp": 19,
+     "congestion": 40,
+     "temp": 20,
      "facilities": [],
      "types": []
     },
     {
      "carNo": 3,
      "status": 1,
-     "congestion": 3,
+     "congestion": 57,
      "temp": 20,
      "facilities": [],
      "types": []
@@ -49,7 +49,7 @@
     {
      "carNo": 2,
      "status": 1,
-     "congestion": 3,
+     "congestion": 52,
      "temp": 19,
      "facilities": [],
      "types": [
@@ -59,7 +59,7 @@
     {
      "carNo": 1,
      "status": 1,
-     "congestion": 2,
+     "congestion": 54,
      "temp": 20,
      "facilities": [
       1,
