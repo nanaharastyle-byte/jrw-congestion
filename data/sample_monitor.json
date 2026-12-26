@@ -1,52 +1,30 @@
 {
- "1044M": [
+ "261C": [
   {
    "cars": [
     {
      "carNo": 1,
      "status": 1,
-     "congestion": -1,
-     "temp": -1,
+     "congestion": 11,
+     "temp": 18,
      "facilities": [],
      "types": []
     },
     {
      "carNo": 2,
      "status": 1,
-     "congestion": -1,
-     "temp": -1,
+     "congestion": 13,
+     "temp": 18,
      "facilities": [],
-     "types": []
+     "types": [
+      3
+     ]
     },
     {
      "carNo": 3,
      "status": 1,
-     "congestion": -1,
-     "temp": -1,
-     "facilities": [],
-     "types": []
-    },
-    {
-     "carNo": 4,
-     "status": 1,
-     "congestion": -1,
-     "temp": -1,
-     "facilities": [],
-     "types": []
-    },
-    {
-     "carNo": 5,
-     "status": 1,
-     "congestion": -1,
-     "temp": -1,
-     "facilities": [],
-     "types": []
-    },
-    {
-     "carNo": 6,
-     "status": 1,
-     "congestion": -1,
-     "temp": -1,
+     "congestion": 7,
+     "temp": 17,
      "facilities": [],
      "types": []
     }
@@ -55,37 +33,44 @@
   {
    "cars": [
     {
+     "carNo": 4,
+     "status": 1,
+     "congestion": 37,
+     "temp": 17,
+     "facilities": [
+      1,
+      2
+     ],
+     "types": []
+    },
+    {
+     "carNo": 5,
+     "status": 1,
+     "congestion": 0,
+     "temp": 18,
+     "facilities": [],
+     "types": [
+      4
+     ]
+    },
+    {
+     "carNo": 6,
+     "status": 1,
+     "congestion": 1,
+     "temp": 18,
+     "facilities": [],
+     "types": [
+      3
+     ]
+    },
+    {
      "carNo": 7,
      "status": 1,
-     "congestion": 73,
-     "temp": 21,
+     "congestion": 12,
+     "temp": 17,
      "facilities": [
-      3,
-      4,
-      5
-     ],
-     "types": []
-    },
-    {
-     "carNo": 8,
-     "status": 1,
-     "congestion": 82,
-     "temp": 20,
-     "facilities": [
-      3,
-      4,
-      5
-     ],
-     "types": []
-    },
-    {
-     "carNo": 9,
-     "status": 1,
-     "congestion": 49,
-     "temp": 20,
-     "facilities": [
-      3,
-      5
+      1,
+      2
      ],
      "types": []
     }
