@@ -1,5 +1,5 @@
 {
- "1004M": [
+ "1018M": [
   {
    "cars": [
     {
@@ -57,7 +57,7 @@
     {
      "carNo": 7,
      "status": 1,
-     "congestion": 31,
+     "congestion": 63,
      "temp": 21,
      "facilities": [
       3,
@@ -69,7 +69,7 @@
     {
      "carNo": 8,
      "status": 1,
-     "congestion": 71,
+     "congestion": 74,
      "temp": 21,
      "facilities": [
       3,
@@ -81,8 +81,8 @@
     {
      "carNo": 9,
      "status": 1,
-     "congestion": 48,
-     "temp": 21,
+     "congestion": 114,
+     "temp": 20,
      "facilities": [
       3,
       5
